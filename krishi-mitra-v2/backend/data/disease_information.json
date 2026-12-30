@@ -1,0 +1,220 @@
+{
+  "_meta": {
+    "notice": "Reviewed agricultural decision-support KB (ICAR / KVK Safe IPM). Decision support only — zero pesticide names or dosages are invented.",
+    "supported_crops": ["tomato", "potato", "pepper"]
+  },
+  "classes": {
+    "Tomato___Early_blight": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Early Blight", "te": "టమాటా — ఆకు మచ్చ తెగులు (Early Blight)" },
+      "symptoms": {
+        "en": "Dark brown spots with concentric rings on older lower leaves, often surrounded by yellowing tissue.",
+        "te": "పాత క్రింది ఆకులపై వలయాకార గోధుమ రంగు మచ్చలు కనిపిస్తాయి, చుట్టూ ఆకు పసుపు రంగులోకి మారుతుంది."
+      },
+      "prevention": {
+        "en": "Remove severely affected lower leaves away from the field. Water at the root zone in the morning; avoid evening overhead irrigation.",
+        "te": "తీవ్రంగా దెబ్బతిన్న క్రింది ఆకులను తొలగించండి. ఉదయం వేళల్లో మొక్క మొదల్లో నీరు పెట్టండి."
+      },
+      "next_steps": {
+        "en": "Confirm with your local Agriculture Officer or KVK (1800-180-1551) before any spray.",
+        "te": "ఏదైనా మందు పిచికారీ చేసే ముందు మీ స్థానిక వ్యవసాయ అధికారి లేదా కె.వి.కె (1800-180-1551) ని సంప్రదించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Late_blight": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Late Blight", "te": "టమాటా — లేట్ బ్లైట్ తెగులు" },
+      "symptoms": {
+        "en": "Irregular water-soaked pale green to dark brown patches on leaves and stems that spread rapidly in humid weather.",
+        "te": "ఆకులు మరియు కాండంపై నీటిలో నానినట్లు ఉండే ముదురు గోధుమ రంగు మచ్చలు వేగంగా వ్యాపిస్తాయి."
+      },
+      "prevention": {
+        "en": "Improve field drainage, space plants for airflow, and carefully remove infected leaves without shaking spores onto healthy plants.",
+        "te": "పొలంలో నీరు నిల్వ ఉండకుండా చూడండి. తెగులు సోకిన ఆకులను జాగ్రత్తగా తొలగించండి."
+      },
+      "next_steps": {
+        "en": "Late blight spreads quickly — contact your Mandal Agriculture Officer today with leaf photos.",
+        "te": "ఈ తెగులు వేగంగా వ్యాపిస్తుంది కాబట్టి వెంటనే మండల వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Bacterial_spot": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Bacterial Spot", "te": "టమాటా — బాక్టీరియల్ మచ్చ తెగులు" },
+      "symptoms": {
+        "en": "Small water-soaked circular spots turning dark brown/black with a greasy appearance on leaves.",
+        "te": "ఆకులపై చిన్న నీటి మచ్చలు ఏర్పడి నలుపు లేదా ముదురు గోధుమ రంగులోకి మారుతాయి."
+      },
+      "prevention": {
+        "en": "Avoid working in the field when foliage is wet. Use clean seedlings and sanitize pruning tools.",
+        "te": "మొక్కలు తడిగా ఉన్నప్పుడు పొలంలో పనులు చేయకండి. శుభ్రమైన నారు వాడండి."
+      },
+      "next_steps": {
+        "en": "Consult your local Agriculture Extension Officer for verified management steps.",
+        "te": "నిర్ధారిత నివారణ చర్యల కోసం స్థానిక వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Leaf_Mold": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Leaf Mold", "te": "టమాటా — ఆకు బూజు తెగులు" },
+      "symptoms": {
+        "en": "Yellow patches on upper leaf surfaces with olive-green fuzzy mold underneath.",
+        "te": "ఆకు పైభాగంలో పసుపు మచ్చలు మరియు క్రింది భాగంలో ఆకుపచ్చ బూజు కనిపిస్తుంది."
+      },
+      "prevention": {
+        "en": "Increase ventilation and spacing; water early in the day at the base.",
+        "te": "మొక్కల మధ్య గాలి తగిలేలా చూసి ఉదయం వేళల్లో మొదల్లో నీరు పెట్టండి."
+      },
+      "next_steps": {
+        "en": "Share underside leaf photos with your KVK specialist.",
+        "te": "ఆకు క్రింది భాగం ఫోటోను కె.వి.కె నిపుణులకు చూపించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Septoria Leaf Spot", "te": "టమాటా — సెప్టోరియా ఆకు మచ్చ" },
+      "symptoms": {
+        "en": "Numerous small circular spots with dark margins and light gray centers on lower leaves.",
+        "te": "క్రింది ఆకులపై ముదురు అంచులతో కూడిన అనేక చిన్న గుండ్రని మచ్చలు."
+      },
+      "prevention": {
+        "en": "Mulch soil around base to prevent splash dispersal and remove infected lower leaves.",
+        "te": "మట్టి చిమ్మకుండా మల్చింగ్ చేసి దెబ్బతిన్న క్రింది ఆకులను తొలగించండి."
+      },
+      "next_steps": {
+        "en": "Consult your local Agriculture Officer for field confirmation.",
+        "te": "క్షేత్రస్థాయి నిర్ధారణ కోసం వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Spider Mites", "te": "టమాటా — సాలీడు పురుగు (Spider Mites)" },
+      "symptoms": {
+        "en": "Fine yellow stippling on leaves, subtle webbing underneath, and leaf curling/drying.",
+        "te": "ఆకులపై చిన్న పసుపు చుక్కలు, క్రింద సాలీడు గూడు మరియు ఆకు ఎండిపోవడం."
+      },
+      "prevention": {
+        "en": "Reduce dust on leaves, maintain adequate soil moisture, and inspect leaf undersides.",
+        "te": "నేల తేమను సరిగ్గా ఉంచి ఆకు క్రింది భాగాన్ని తరచుగా పరిశీలించండి."
+      },
+      "next_steps": {
+        "en": "Show leaf undersides to your Agriculture Officer for safe mite management.",
+        "te": "సురక్షిత నివారణ కోసం ఆకు క్రింది భాగాన్ని అధికారికి చూపించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Target_Spot": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Target Spot", "te": "టమాటా — టార్గెట్ స్పాట్" },
+      "symptoms": {
+        "en": "Circular brown spots with concentric rings leading to premature leaf drop.",
+        "te": "వలయాకార గోధుమ మచ్చలు ఏర్పడి ఆకులు అకాలంగా రాలిపోతాయి."
+      },
+      "prevention": {
+        "en": "Remove fallen infected leaves and keep canopy dry with proper spacing.",
+        "te": "రాలిన ఆకులను శుభ్రం చేసి మొక్కల మధ్య గాలి తగిలేలా ఉంచండి."
+      },
+      "next_steps": {
+        "en": "Confirm with your local KVK or Mandal Agriculture Officer.",
+        "te": "స్థానిక కె.వి.కె లేదా మండల వ్యవసాయ అధికారితో నిర్ధారించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Yellow Leaf Curl Virus", "te": "టమాటా — ఆకు ముడత వైరస్" },
+      "symptoms": {
+        "en": "Upward curling of leaf margins, yellowing between veins, and stunted growth.",
+        "te": "ఆకుల అంచులు పైకి ముడుచుకుపోయి పసుపు రంగులోకి మారి మొక్క పెరుగుదల ఆగిపోతుంది."
+      },
+      "prevention": {
+        "en": "Clear weeds around field bunds and monitor for whiteflies.",
+        "te": "పొలం గట్లపై కలుపు శుభ్రం చేసి తెల్లదోమను గమనించండి."
+      },
+      "next_steps": {
+        "en": "Consult your Agriculture Officer before uprooting severely stunted plants.",
+        "te": "తీవ్రంగా దెబ్బతిన్న మొక్కల విషయంలో వ్యవసాయ అధికారి సలహా తీసుకోండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "crop": "tomato",
+      "display_name": { "en": "Tomato — Mosaic Virus", "te": "టమాటా — మొజాయిక్ వైరస్" },
+      "symptoms": {
+        "en": "Mottled light-green and yellow pattern on leaves with distorted growth.",
+        "te": "ఆకులపై లేత ఆకుపచ్చ మరియు పసుపు మచ్చల మిశ్రమం, ఆకు ఆకారం మారడం."
+      },
+      "prevention": {
+        "en": "Wash hands and sanitize tools before handling healthy plants; avoid tobacco residue near seedlings.",
+        "te": "ఆరోగ్యకరమైన మొక్కలను తాకే ముందు చేతులు మరియు పరికరాలను శుభ్రం చేసుకోండి."
+      },
+      "next_steps": {
+        "en": "Contact your local Agriculture Officer for confirmation.",
+        "te": "నిర్ధారణ కోసం మీ స్థానిక వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Tomato___healthy": {
+      "crop": "tomato",
+      "display_name": { "en": "Healthy Tomato Leaf", "te": "ఆరోగ్యకరమైన టమాటా ఆకు" },
+      "symptoms": { "en": "Uniform green leaf with no visible lesions.", "te": "ఎటువంటి మచ్చలు లేని ఆరోగ్యకరమైన ఆకు." },
+      "prevention": { "en": "Continue regular morning scouting and root-zone watering.", "te": "ప్రతిరోజూ ఉదయం పొలాన్ని పరిశీలించడం కొనసాగించండి." },
+      "next_steps": { "en": "If other leaves show spots, scan those specific leaves.", "te": "ఇతర ఆకులపై మచ్చలు ఉంటే వాటి ఫోటో తీయండి." },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Potato___Early_blight": {
+      "crop": "potato",
+      "display_name": { "en": "Potato — Early Blight", "te": "బంగాళాదుంప — ఆకు మచ్చ తెగులు" },
+      "symptoms": { "en": "Brown lesions with concentric rings on lower leaves.", "te": "క్రింది ఆకులపై వలయాకార గోధుమ మచ్చలు." },
+      "prevention": { "en": "Practice crop rotation and remove infected debris.", "te": "పంట మార్పిడి పాటించండి మరియు దెబ్బతిన్న ఆకులను తొలగించండి." },
+      "next_steps": { "en": "Consult your local Agriculture Officer or KVK (1800-180-1551).", "te": "స్థానిక వ్యవసాయ అధికారి లేదా కె.వి.కె (1800-180-1551) ని సంప్రదించండి." },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Potato___Late_blight": {
+      "crop": "potato",
+      "display_name": { "en": "Potato — Late Blight", "te": "బంగాళాదుంప — లేట్ బ్లైట్" },
+      "symptoms": { "en": "Dark water-soaked lesions on leaves and stems.", "te": "ఆకులు మరియు కాండంపై నీటిలో నానిన ముదురు మచ్చలు." },
+      "prevention": { "en": "Ensure good drainage and avoid wet canopy.", "te": "పొలంలో నీరు నిల్వ ఉండకుండా చూడండి." },
+      "next_steps": { "en": "Contact your Mandal Agriculture Officer immediately.", "te": "వెంటనే మండల వ్యవసాయ అధికారిని సంప్రదించండి." },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Potato___healthy": {
+      "crop": "potato",
+      "display_name": { "en": "Healthy Potato Leaf", "te": "ఆరోగ్యకరమైన బంగాళాదుంప ఆకు" },
+      "symptoms": { "en": "Healthy green foliage.", "te": "ఆరోగ్యకరమైన ఆకుపచ్చ ఆకు." },
+      "prevention": { "en": "Maintain balanced soil moisture.", "te": "సమతుల్య నేల తేమను కొనసాగించండి." },
+      "next_steps": { "en": "Continue routine field checks.", "te": "సాధారణ పొలం తనిఖీ కొనసాగించండి." },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "crop": "pepper",
+      "display_name": { "en": "Pepper Bell — Bacterial Spot", "te": "మిరప — బాక్టీరియల్ మచ్చ తెగులు" },
+      "symptoms": { "en": "Small dark water-soaked spots on leaves.", "te": "ఆకులపై చిన్న ముదురు నీటి మచ్చలు." },
+      "prevention": { "en": "Avoid overhead watering and use clean seed.", "te": "పైనుండి నీరు చల్లకుండా శుభ్రమైన విత్తనాలు వాడండి." },
+      "next_steps": { "en": "Consult your local Agriculture Officer.", "te": "స్థానిక వ్యవసాయ అధికారిని సంప్రదించండి." },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "Pepper,_bell___healthy": {
+      "crop": "pepper",
+      "display_name": { "en": "Healthy Pepper Bell Leaf", "te": "ఆరోగ్యకరమైన మిరప ఆకు" },
+      "symptoms": { "en": "Clean green leaf without spots.", "te": "మచ్చలు లేని ఆరోగ్యకరమైన ఆకు." },
+      "prevention": { "en": "Maintain balanced irrigation.", "te": "సమతుల్య నీటిపారుదల కొనసాగించండి." },
+      "next_steps": { "en": "Continue routine scouting.", "te": "సాధారణ పరిశీలన కొనసాగించండి." },
+      "source": "ICAR / KVK Safe IPM Advisory"
+    },
+    "uncertain": {
+      "crop": "unknown",
+      "display_name": { "en": "Uncertain — Needs Expert Review", "te": "నిర్ధారణ కాలేదు — నిపుణుల పరిశీలన అవసరం" },
+      "symptoms": { "en": "Cannot safely confirm disease from this input alone.", "te": "ఈ ఫోటో ఆధారంగా వ్యాధిని ఖచ్చితంగా నిర్ధారించలేకపోతున్నాము." },
+      "prevention": { "en": "Do not spray chemicals based on a guess.", "te": "ఊహించి ఎటువంటి రసాయన మందులు పిచికారీ చేయకండి." },
+      "next_steps": {
+        "en": "Retake a clear daylight photo or call Kissan Call Centre (1800-180-1551).",
+        "te": "పగటి వెలుతురులో స్పష్టమైన ఫోటో తీయండి లేదా కిసాన్ కాల్ సెంటర్ (1800-180-1551) కు కాల్ చేయండి."
+      },
+      "source": "Krishi Mitra 3-Gate Safety Policy"
+    }
+  }
+}

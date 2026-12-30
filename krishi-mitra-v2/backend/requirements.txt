@@ -1,0 +1,5 @@
+Flask>=3.0.0
+Pillow>=10.0.0
+# Optional for running plant_disease_model.h5 locally (Python 3.11/3.12 recommended):
+# tensorflow>=2.15.0
+# numpy>=1.26.0

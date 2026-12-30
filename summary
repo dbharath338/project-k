@@ -1,0 +1,17 @@
+# Krishi Mitra AI — Project Summary
+
+## 1. Overview
+**Krishi Mitra AI** (`krishi-mitra-v2/`) is a voice-first, bilingual (**Telugu + English**) crop disease decision-support web application.
+
+> **Safety Rule:** Decision support only — not a final diagnosis. Zero pesticide names or chemical dosages are invented anywhere in this project.
+
+## 2. Core Modules
+- **Voice Home (`/`):** Giant mic button, 5 states (`Ready`, `Listening`, `Processing`, `Speaking`, `Error`), Stop/Replay/Retry controls, editable transcript, live **Your Problem Card**, and brief repeated questioning (Crop → Symptom → Duration → Affected Part → Spread/Field Condition).
+- **Leaf Scan (`/scan`):** Camera/upload (`JPG`/`PNG`, max 10 MB) + Demo Leaf Gallery, **3-Gate Safety Pipeline** (Gate 1 Quality, Gate 2 Crop Match, Gate 3 Confidence ≥ `0.60`), severity scoring, reviewed TE+EN guidance, Listen button, Care Chat, and KVK/Officer escalation (`1800-180-1551`).
+- **Call Krishi Mitra (`/call`):** Web-Call Prototype (`Press 1 · తెలుగు` / `Press 2 · English`), active call timer, Mute/Speaker/End Call, brief repeated questioning, and photo-link handoff.
+- **Farm Tools (`/tools`):** Smart Irrigation Advisor (`/api/irrigation/advise`), Government Schemes (PM-KISAN, PMFBY, Soil Health Card), and Mandi/MSP reference.
+- **History (`/history`) & Help (`/about`):** Local-device demo history, Roadmap cards (`F9`–`F11`), privacy policy, and expert escalation.
+
+## 3. Running Locally
+- **Backend (port 5001):** `cd krishi-mitra-v2\backend` → `python app.py`
+- **Frontend (port 5174):** `cd krishi-mitra-v2\frontend` → `npm run dev`
